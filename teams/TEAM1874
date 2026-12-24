@@ -1,8 +1,8 @@
-BL1,T,Baltimore,Lord Baltimores
-BR2,T,Brooklyn,Atlantics
-BS1,T,Boston,Braves
-CH2,T,Chicago,White Stockings
-HR1,T,Hartford,Dark Blues
-NY2,T,New York,Mutuals
-PH1,T,Philadelphia,Athletics
-PH2,T,Philadelphia,White Stockings
+BL1,NA,Baltimore,Lord Baltimores
+BR2,NA,Brooklyn,Atlantics
+BS1,NA,Boston,Braves
+CH2,NA,Chicago,White Stockings
+HR1,NA,Hartford,Dark Blues
+NY2,NA,New York,Mutuals
+PH1,NA,Philadelphia,Athletics
+PH2,NA,Philadelphia,White Stockings

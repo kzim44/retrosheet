@@ -1,13 +1,13 @@
-BR2,T,Brooklyn,Atlantics
-BS1,T,Boston,Red Stockings
-CH2,T,Chicago,White Stockings
-HR1,T,Hartford,Dark Blues
-KEO,T,Keokuk,Westerns
-NH1,T,New Haven,Elm Citys
-NY2,T,New York,Mutuals
-PH1,T,Philadelphia,Athletics
-PH2,T,Philadelphia,White Stockings
-PH3,T,Philadelphia,Centennials
-SL1,T,St. Louis,Reds
-SL2,T,St. Louis,Brown Stockings
-WS6,T,Washington,Nationals
+BR2,NA,Brooklyn,Atlantics
+BS1,NA,Boston,Red Stockings
+CH2,NA,Chicago,White Stockings
+HR1,NA,Hartford,Dark Blues
+KEO,NA,Keokuk,Westerns
+NH1,NA,New Haven,Elm Citys
+NY2,NA,New York,Mutuals
+PH1,NA,Philadelphia,Athletics
+PH2,NA,Philadelphia,White Stockings
+PH3,NA,Philadelphia,Centennials
+SL1,NA,St. Louis,Reds
+SL2,NA,St. Louis,Brown Stockings
+WS6,NA,Washington,Nationals

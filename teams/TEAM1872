@@ -1,11 +1,11 @@
-BL1,T,Baltimore,Lord Baltimores
-BR1,T,Brooklyn,Eckfords
-BR2,T,Brooklyn,Atlantics
-BS1,T,Boston,Braves
-CL1,T,Cleveland,Forest Cities
-MID,T,Middletown,Mansfields
-NY2,T,New York,Mutuals
-PH1,T,Philadelphia,Athletics
-TRO,T,Troy,Haymakers
-WS3,T,Washington,Olympics
-WS4,T,Washington,Nationals
+BL1,NA,Baltimore,Lord Baltimores
+BR1,NA,Brooklyn,Eckfords
+BR2,NA,Brooklyn,Atlantics
+BS1,NA,Boston,Braves
+CL1,NA,Cleveland,Forest Cities
+MID,NA,Middletown,Mansfields
+NY2,NA,New York,Mutuals
+PH1,NA,Philadelphia,Athletics
+TRO,NA,Troy,Haymakers
+WS3,NA,Washington,Olympics
+WS4,NA,Washington,Nationals
